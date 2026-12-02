@@ -151,12 +151,17 @@
             "score": 8.4,
             "date": "2026-10-31T08:30:47Z",
             "commit": "1011280d6b50f29ddd3dda936bc9c769d58b460f"
+          },
+          {
+            "score": 8.5,
+            "date": "2026-11-20T13:32:11Z",
+            "commit": "26c484dd6391adf17dc36ef03a0cc57f86b3a2d7"
           }
         ],
         "current": {
-          "score": 8.5,
-          "date": "2026-11-20T13:32:11Z",
-          "commit": "26c484dd6391adf17dc36ef03a0cc57f86b3a2d7"
+          "score": 8.3,
+          "date": "2026-12-02T02:51:28Z",
+          "commit": "f48d1028403c57a75e532ef1638ac98d5c1f4c69"
         }
       },
       "mla": {
@@ -811,12 +816,17 @@
             "score": 8.2,
             "date": "2026-11-04T09:46:53Z",
             "commit": "2af29d6c684c457acde1b897d34defa2951abea6"
+          },
+          {
+            "score": 8.3,
+            "date": "2026-11-18T10:38:59Z",
+            "commit": "b364969fb062bb15857711b698b074ca4b2920e9"
           }
         ],
         "current": {
-          "score": 8.3,
-          "date": "2026-11-18T10:38:59Z",
-          "commit": "b364969fb062bb15857711b698b074ca4b2920e9"
+          "score": 8.2,
+          "date": "2026-12-02T02:48:48Z",
+          "commit": "f914dcd802734bfac59c44a1a3727b1e8149d951"
         }
       },
       "wallet-r2ps": {
