@@ -156,12 +156,17 @@
             "score": 8.5,
             "date": "2026-11-20T13:32:11Z",
             "commit": "26c484dd6391adf17dc36ef03a0cc57f86b3a2d7"
+          },
+          {
+            "score": 8.3,
+            "date": "2026-12-02T02:51:28Z",
+            "commit": "f48d1028403c57a75e532ef1638ac98d5c1f4c69"
           }
         ],
         "current": {
-          "score": 8.3,
-          "date": "2026-12-02T02:51:28Z",
-          "commit": "f48d1028403c57a75e532ef1638ac98d5c1f4c69"
+          "score": 8.2,
+          "date": "2026-12-05T02:42:58Z",
+          "commit": "23c352b5d5e51e37c33b1e7ed345b98d867fa1c5"
         }
       },
       "mla": {
@@ -275,12 +280,17 @@
             "score": 8,
             "date": "2026-10-24T16:19:31Z",
             "commit": "e1ca53a3891c4272615a9729a4d3bdb8ebcf42e0"
+          },
+          {
+            "score": 7.9,
+            "date": "2026-10-31T07:08:28Z",
+            "commit": "0690df346c2ee632fefd31e8292406627c18da71"
           }
         ],
         "current": {
-          "score": 7.9,
-          "date": "2026-10-31T07:08:28Z",
-          "commit": "0690df346c2ee632fefd31e8292406627c18da71"
+          "score": 7.8,
+          "date": "2026-12-05T01:30:55Z",
+          "commit": "910c576b0dd1445b8ff2a73bee7872963a7ae69d"
         }
       },
       ".github": {
