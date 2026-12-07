@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T09:08:02Z",
-  "latest_scorecard_at": "2026-12-06T08:51:30Z",
+  "generated_at": "2026-12-07T10:06:02Z",
+  "latest_scorecard_at": "2026-12-07T09:15:24Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "47786759446",
+    "workflow_run_id": "47796575835",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
@@ -423,16 +423,16 @@
       "score_status": "available",
       "workflow_status": "missing_approved_workflow",
       "status": "available",
-      "date": "2026-12-05T01:30:55Z",
-      "commit": "910c576b0dd1445b8ff2a73bee7872963a7ae69d",
-      "commit_short": "910c576",
-      "commit_url": "https://github.com/diggsweden/mla/commit/910c576b0dd1445b8ff2a73bee7872963a7ae69d",
+      "date": "2026-12-07T09:15:24Z",
+      "commit": "5d2c47c91aabfa830235d1cfe8644e34f53343c9",
+      "commit_short": "5d2c47c",
+      "commit_url": "https://github.com/diggsweden/mla/commit/5d2c47c91aabfa830235d1cfe8644e34f53343c9",
       "previous_score": 7.8,
       "previous_date": "2026-12-05T01:30:55Z",
       "previous_commit": "910c576b0dd1445b8ff2a73bee7872963a7ae69d",
       "delta": 0,
-      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/mla/compare/910c576b0dd1445b8ff2a73bee7872963a7ae69d/910c576b0dd1445b8ff2a73bee7872963a7ae69d",
-      "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/mla/commit/910c576b0dd1445b8ff2a73bee7872963a7ae69d"
+      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/mla/compare/910c576b0dd1445b8ff2a73bee7872963a7ae69d/5d2c47c91aabfa830235d1cfe8644e34f53343c9",
+      "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/mla/commit/5d2c47c91aabfa830235d1cfe8644e34f53343c9"
     },
     {
       "name": "diggsweden/nono-wrapper",
