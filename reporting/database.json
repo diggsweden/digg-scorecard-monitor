@@ -161,12 +161,17 @@
             "score": 8.3,
             "date": "2026-12-02T02:51:28Z",
             "commit": "f48d1028403c57a75e532ef1638ac98d5c1f4c69"
+          },
+          {
+            "score": 8.2,
+            "date": "2026-12-05T02:42:58Z",
+            "commit": "23c352b5d5e51e37c33b1e7ed345b98d867fa1c5"
           }
         ],
         "current": {
-          "score": 8.2,
-          "date": "2026-12-05T02:42:58Z",
-          "commit": "23c352b5d5e51e37c33b1e7ed345b98d867fa1c5"
+          "score": 8.1,
+          "date": "2026-12-09T02:44:49Z",
+          "commit": "c32f1866495fd5c115db6072ceeb435e025b93ed"
         }
       },
       "mla": {
@@ -960,12 +965,17 @@
             "score": 7.9,
             "date": "2026-11-27T08:47:08Z",
             "commit": "b4ab1aec95e984daa0e81270141e66f5c95e737f"
+          },
+          {
+            "score": 8,
+            "date": "2026-11-27T09:48:43Z",
+            "commit": "8f76a2ca05ea22a26da78dfb69aab8ae2fbdff23"
           }
         ],
         "current": {
-          "score": 8,
-          "date": "2026-11-27T09:48:43Z",
-          "commit": "8f76a2ca05ea22a26da78dfb69aab8ae2fbdff23"
+          "score": 7.8,
+          "date": "2026-12-09T02:44:02Z",
+          "commit": "ce267fbca7c0b9282f8561eba9e82827fc74eaf4"
         }
       },
       "wallet-provider": {
@@ -2026,12 +2036,17 @@
             "score": 6.3,
             "date": "2026-11-04T09:49:27Z",
             "commit": "d990a6dfd2d26a8af03d6f60e1d6b2e15c5678f8"
+          },
+          {
+            "score": 6.4,
+            "date": "2026-11-07T09:13:30Z",
+            "commit": "d990a6dfd2d26a8af03d6f60e1d6b2e15c5678f8"
           }
         ],
         "current": {
-          "score": 6.4,
-          "date": "2026-11-07T09:13:30Z",
-          "commit": "d990a6dfd2d26a8af03d6f60e1d6b2e15c5678f8"
+          "score": 6.3,
+          "date": "2026-12-09T02:44:44Z",
+          "commit": "ff8ce368cb956c3f9c61b721971776a6366d1e23"
         }
       },
       "dcat-ap-se-processor": {
@@ -2093,11 +2108,17 @@
         }
       },
       "wallet-auth": {
-        "previous": [],
+        "previous": [
+          {
+            "score": 5.2,
+            "date": "2026-11-21T09:45:10Z",
+            "commit": "4a981be229657630a705b916a83ea702590ce0f4"
+          }
+        ],
         "current": {
-          "score": 5.2,
-          "date": "2026-11-21T09:45:10Z",
-          "commit": "4a981be229657630a705b916a83ea702590ce0f4"
+          "score": 5.8,
+          "date": "2026-12-09T02:22:34Z",
+          "commit": "401771cba27b70cb24bb71cc888f6383659e3ec5"
         }
       }
     }
