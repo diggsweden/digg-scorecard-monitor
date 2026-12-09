@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T13:06:43Z",
+  "generated_at": "2026-12-09T14:07:08Z",
   "latest_scorecard_at": "2026-12-09T12:38:07Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "48308577314",
+    "workflow_run_id": "48319836008",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
@@ -1069,11 +1069,11 @@
       "commit": "0dac5712ffb915b5efe800dd0cd167057931964d",
       "commit_short": "0dac571",
       "commit_url": "https://github.com/diggsweden/wallet-r2ps/commit/0dac5712ffb915b5efe800dd0cd167057931964d",
-      "previous_score": 7.8,
-      "previous_date": "2026-12-09T02:44:02Z",
-      "previous_commit": "ce267fbca7c0b9282f8561eba9e82827fc74eaf4",
-      "delta": 0.1,
-      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-r2ps/compare/ce267fbca7c0b9282f8561eba9e82827fc74eaf4/0dac5712ffb915b5efe800dd0cd167057931964d",
+      "previous_score": 7.9,
+      "previous_date": "2026-12-09T12:38:07Z",
+      "previous_commit": "0dac5712ffb915b5efe800dd0cd167057931964d",
+      "delta": 0,
+      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-r2ps/compare/0dac5712ffb915b5efe800dd0cd167057931964d/0dac5712ffb915b5efe800dd0cd167057931964d",
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-r2ps/commit/0dac5712ffb915b5efe800dd0cd167057931964d"
     },
     {
