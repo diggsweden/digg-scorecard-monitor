@@ -3,7 +3,7 @@
 ## Summary
 
 | Repository | Commit | Score | Date | Score Delta | Report |
-| -- | -- | -- |
+| -- | -- |
 | [diggsweden/.github](https://github.com/diggsweden/.github) | [369bfb6](https://github.com/diggsweden/.github/commit/369bfb64c52d971a54beebae5d788b377ae90a1d) | 7.2 | 2025-11-29T02:25:17Z | 0 / [Details](https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/.github/compare/369bfb64c52d971a54beebae5d788b377ae90a1d/369bfb64c52d971a54beebae5d788b377ae90a1d) | [View](https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/.github/commit/369bfb64c52d971a54beebae5d788b377ae90a1d) |
 | [diggsweden/android-access-mechanism](https://github.com/diggsweden/android-access-mechanism) | - | - | - | - | - |
 | [diggsweden/cose-lib](https://github.com/diggsweden/cose-lib) | [ae1f793](https://github.com/diggsweden/cose-lib/commit/ae1f79382c8f46d81ce4499d75d02ffe78f37be2) | 6.8 | 2026-12-12T01:47:56Z | 0.2 / [Details](https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/cose-lib/compare/25a3e92ceec72b869e2d04e4cbdebd9660ad8b7a/ae1f79382c8f46d81ce4499d75d02ffe78f37be2) | [View](https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/cose-lib/commit/ae1f79382c8f46d81ce4499d75d02ffe78f37be2) |
