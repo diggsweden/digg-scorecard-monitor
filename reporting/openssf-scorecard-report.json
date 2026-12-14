@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T10:06:27Z",
-  "latest_scorecard_at": "2026-12-14T05:33:51Z",
+  "generated_at": "2026-12-14T11:06:47Z",
+  "latest_scorecard_at": "2026-12-14T10:58:10Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "49261233103",
+    "workflow_run_id": "49271835500",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
@@ -812,16 +812,16 @@
       "score_status": "available",
       "workflow_status": "missing_approved_workflow",
       "status": "available",
-      "date": "2026-12-11T15:48:30Z",
-      "commit": "9043fb98ac0296eb692c9321129b685b06d48538",
-      "commit_short": "9043fb9",
-      "commit_url": "https://github.com/diggsweden/wallet-app-ios/commit/9043fb98ac0296eb692c9321129b685b06d48538",
+      "date": "2026-12-14T10:58:10Z",
+      "commit": "47019c7032d89d5a0664761957edcf5b849a8af9",
+      "commit_short": "47019c7",
+      "commit_url": "https://github.com/diggsweden/wallet-app-ios/commit/47019c7032d89d5a0664761957edcf5b849a8af9",
       "previous_score": 7.3,
       "previous_date": "2026-12-02T15:29:48Z",
       "previous_commit": "95bc97adc072a8d3711d924f74102d78403ec32c",
       "delta": 0,
-      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-app-ios/compare/95bc97adc072a8d3711d924f74102d78403ec32c/9043fb98ac0296eb692c9321129b685b06d48538",
-      "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-app-ios/commit/9043fb98ac0296eb692c9321129b685b06d48538"
+      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-app-ios/compare/95bc97adc072a8d3711d924f74102d78403ec32c/47019c7032d89d5a0664761957edcf5b849a8af9",
+      "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-app-ios/commit/47019c7032d89d5a0664761957edcf5b849a8af9"
     },
     {
       "name": "diggsweden/wallet-attestation-issuer",
