@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T06:15:18Z",
+  "generated_at": "2026-12-14T07:17:56Z",
   "latest_scorecard_at": "2026-12-14T05:33:51Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "49225460696",
+    "workflow_run_id": "49233946085",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
@@ -427,11 +427,11 @@
       "commit": "e55f71f980548db78aadded8fe151bf2716d8701",
       "commit_short": "e55f71f",
       "commit_url": "https://github.com/diggsweden/mla/commit/e55f71f980548db78aadded8fe151bf2716d8701",
-      "previous_score": 7.8,
-      "previous_date": "2026-12-05T01:30:55Z",
-      "previous_commit": "910c576b0dd1445b8ff2a73bee7872963a7ae69d",
-      "delta": 0.2,
-      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/mla/compare/910c576b0dd1445b8ff2a73bee7872963a7ae69d/e55f71f980548db78aadded8fe151bf2716d8701",
+      "previous_score": 8,
+      "previous_date": "2026-12-14T05:33:51Z",
+      "previous_commit": "e55f71f980548db78aadded8fe151bf2716d8701",
+      "delta": 0,
+      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/mla/compare/e55f71f980548db78aadded8fe151bf2716d8701/e55f71f980548db78aadded8fe151bf2716d8701",
       "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/mla/commit/e55f71f980548db78aadded8fe151bf2716d8701"
     },
     {
