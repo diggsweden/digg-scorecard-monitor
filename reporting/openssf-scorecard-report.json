@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T10:05:45Z",
+  "generated_at": "2026-12-16T11:05:29Z",
   "latest_scorecard_at": "2026-12-16T02:47:39Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "49770856614",
+    "workflow_run_id": "49781706376",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
@@ -457,11 +457,11 @@
       "report_url": null
     },
     {
-      "name": "diggsweden/nordisk-fortroendemodell",
+      "name": "diggsweden/nordisk-fortroendemodell-ledarkompassen",
       "platform": "github.com",
       "org": "diggsweden",
-      "repo": "nordisk-fortroendemodell",
-      "url": "https://github.com/diggsweden/nordisk-fortroendemodell",
+      "repo": "nordisk-fortroendemodell-ledarkompassen",
+      "url": "https://github.com/diggsweden/nordisk-fortroendemodell-ledarkompassen",
       "score": null,
       "score_status": "missing_scorecard_data",
       "workflow_status": "missing_approved_workflow",
