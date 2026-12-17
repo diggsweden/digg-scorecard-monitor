@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T12:05:45Z",
+  "generated_at": "2026-12-17T13:04:13Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "50048757492",
+    "workflow_run_id": "50059386760",
     "org": "diggsweden",
     "api_path": "/orgs/diggsweden/repos?type=public"
   },
   "summary": {
     "total_repositories": 95,
     "active_repositories": 0,
-    "archived_repositories": 44,
+    "archived_repositories": 45,
     "fork_repositories": 9
   },
   "repositories": [
@@ -274,7 +274,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T11:05:48Z",
+      "pushed_at": "2026-12-17T12:07:42Z",
       "fork": null,
       "archived": null,
       "private": null,
@@ -484,7 +484,7 @@
       "repo": "forge-ci",
       "url": "https://github.com/diggsweden/forge-ci",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T08:35:39Z",
+      "pushed_at": "2026-12-17T12:59:58Z",
       "fork": null,
       "archived": null,
       "private": null,
@@ -500,7 +500,7 @@
       "default_branch": "main",
       "pushed_at": "2026-12-08T06:15:57Z",
       "fork": null,
-      "archived": null,
+      "archived": true,
       "private": null,
       "visibility": "public",
       "github_license": null
@@ -750,7 +750,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T11:30:55Z",
+      "pushed_at": "2026-12-17T12:32:08Z",
       "fork": null,
       "archived": null,
       "private": null,
@@ -806,7 +806,7 @@
       "repo": "rest-api-profil-lint-processor",
       "url": "https://github.com/diggsweden/rest-api-profil-lint-processor",
       "default_branch": "main",
-      "pushed_at": "2026-12-17T12:04:54Z",
+      "pushed_at": "2026-12-17T12:06:15Z",
       "fork": null,
       "archived": null,
       "private": null,
