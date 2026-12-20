@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T06:07:41Z",
-  "latest_scorecard_at": "2026-12-20T03:04:38Z",
+  "generated_at": "2026-12-20T07:05:37Z",
+  "latest_scorecard_at": "2026-12-20T06:44:19Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "50589367352",
+    "workflow_run_id": "50594429520",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
@@ -1043,16 +1043,16 @@
       "score_status": "available",
       "workflow_status": "missing_approved_workflow",
       "status": "available",
-      "date": "2026-12-20T03:04:38Z",
-      "commit": "2809d0da01c5bc1b7854ea1ca71b1c7a5d75940e",
-      "commit_short": "2809d0d",
-      "commit_url": "https://github.com/diggsweden/wallet-r2ps/commit/2809d0da01c5bc1b7854ea1ca71b1c7a5d75940e",
+      "date": "2026-12-20T06:44:19Z",
+      "commit": "e7e88b7b07a9d3bb101838e0271a1f50c80423db",
+      "commit_short": "e7e88b7",
+      "commit_url": "https://github.com/diggsweden/wallet-r2ps/commit/e7e88b7b07a9d3bb101838e0271a1f50c80423db",
       "previous_score": 7.5,
       "previous_date": "2026-12-12T02:45:56Z",
       "previous_commit": "0b0f1d1b5fb4036ff68ccdf252fc87710ca8b0a8",
       "delta": 0,
-      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-r2ps/compare/0b0f1d1b5fb4036ff68ccdf252fc87710ca8b0a8/2809d0da01c5bc1b7854ea1ca71b1c7a5d75940e",
-      "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-r2ps/commit/2809d0da01c5bc1b7854ea1ca71b1c7a5d75940e"
+      "details_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-r2ps/compare/0b0f1d1b5fb4036ff68ccdf252fc87710ca8b0a8/e7e88b7b07a9d3bb101838e0271a1f50c80423db",
+      "report_url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/diggsweden/wallet-r2ps/commit/e7e88b7b07a9d3bb101838e0271a1f50c80423db"
     },
     {
       "name": "diggsweden/wallet-r2ps-specification",
