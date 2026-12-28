@@ -1744,12 +1744,17 @@
             "score": 7.3,
             "date": "2026-12-02T15:29:48Z",
             "commit": "95bc97adc072a8d3711d924f74102d78403ec32c"
+          },
+          {
+            "score": 7.2,
+            "date": "2026-12-14T15:33:36Z",
+            "commit": "b142c77c9dab7391be15f438867598060cce48ae"
           }
         ],
         "current": {
-          "score": 7.2,
-          "date": "2026-12-14T15:33:36Z",
-          "commit": "b142c77c9dab7391be15f438867598060cce48ae"
+          "score": 6.9,
+          "date": "2026-12-28T12:55:29Z",
+          "commit": "c4e2a35bae78f8e2f48ddbc8541f5c3138388d97"
         }
       },
       "wallet-attribute-attestation": {
