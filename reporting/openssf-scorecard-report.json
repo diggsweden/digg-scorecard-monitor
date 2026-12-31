@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:04:54Z",
+  "generated_at": "2026-12-31T16:06:07Z",
   "latest_scorecard_at": "2026-12-30T02:48:00Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "52987061597",
+    "workflow_run_id": "52996186841",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",

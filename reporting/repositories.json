@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:04:21Z",
+  "generated_at": "2026-12-31T16:05:35Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "52987061597",
+    "workflow_run_id": "52996186841",
     "org": "diggsweden",
     "api_path": "/orgs/diggsweden/repos?type=public"
   },
@@ -274,7 +274,7 @@
       "repo": "digg-scorecard-monitor",
       "url": "https://github.com/diggsweden/digg-scorecard-monitor",
       "default_branch": "main",
-      "pushed_at": "2026-12-31T14:06:21Z",
+      "pushed_at": "2026-12-31T15:06:21Z",
       "fork": null,
       "archived": null,
       "private": null,
@@ -750,7 +750,7 @@
       "repo": "opensource-docs",
       "url": "https://github.com/diggsweden/opensource-docs",
       "default_branch": "main",
-      "pushed_at": "2026-12-31T14:30:49Z",
+      "pushed_at": "2026-12-31T15:30:41Z",
       "fork": null,
       "archived": null,
       "private": null,
