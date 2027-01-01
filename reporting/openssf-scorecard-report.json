@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T18:05:56Z",
-  "latest_scorecard_at": "2026-12-30T02:48:00Z",
+  "generated_at": "2027-01-01T03:06:39Z",
+  "latest_scorecard_at": "2027-01-01T01:35:55Z",
   "source": {
     "repository": "diggsweden/digg-scorecard-monitor",
     "workflow": "scorecard-monitor.yml",
-    "workflow_run_id": "53013762841",
+    "workflow_run_id": "53079902553",
     "scope_path": "reporting/scope.json",
     "report_exclusions_path": "reporting/report-exclusions.json",
     "report_exclusion_key": "openssf_scorecard",
@@ -790,7 +790,7 @@
       "score_status": "available",
       "workflow_status": "missing_approved_workflow",
       "status": "available",
-      "date": "2026-12-28T15:09:43Z",
+      "date": "2027-01-01T01:35:55Z",
       "commit": "d064b1dbdcb4a90854f9888020d5e1619dccb4b1",
       "commit_short": "d064b1d",
       "commit_url": "https://github.com/diggsweden/wallet-app-ios/commit/d064b1dbdcb4a90854f9888020d5e1619dccb4b1",
